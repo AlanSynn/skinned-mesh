@@ -1,6 +1,6 @@
 [submodule "external/MagicArticulate"]
 	path = external/MagicArticulate
-	url = https://github.com/Seed3D/MagicArticulate.git
+	url = https://github.com/AlanSynn/MagicArticulate.git
 [submodule "external/RigAnything"]
 	path = external/RigAnything
 	url = https://github.com/Isabella98Liu/RigAnything.git
