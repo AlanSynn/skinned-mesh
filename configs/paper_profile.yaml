@@ -1,0 +1,5 @@
+am_profile:
+  min_clearance_mm: 0.3
+  amin_mm2: 10.0
+  friction_bump_radius_mm: 0.7
+  resolution_hint_mm: 0.1

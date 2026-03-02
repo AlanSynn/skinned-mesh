@@ -1,0 +1,185 @@
+{
+  "dropped_transition_ids": [
+    "joint16->joint11"
+  ],
+  "evidence": [
+    {
+      "chain_id": "joint0",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint0->joint2"
+    },
+    {
+      "chain_id": "joint1",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint1->joint3"
+    },
+    {
+      "chain_id": "joint10",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint10->joint7"
+    },
+    {
+      "chain_id": "joint11",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint11->joint12"
+    },
+    {
+      "chain_id": "joint15",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint15->joint16"
+    },
+    {
+      "chain_id": "joint16",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint16->joint11"
+    },
+    {
+      "chain_id": "joint17",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint17->joint20"
+    },
+    {
+      "chain_id": "joint19",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint19->joint21"
+    },
+    {
+      "chain_id": "joint2",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint2->joint1"
+    },
+    {
+      "chain_id": "joint20",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint20->joint23"
+    },
+    {
+      "chain_id": "joint21",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint21->joint22"
+    },
+    {
+      "chain_id": "joint23",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint23->joint25"
+    },
+    {
+      "chain_id": "joint25",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint25->joint27"
+    },
+    {
+      "chain_id": "joint26",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint26->joint24"
+    },
+    {
+      "chain_id": "joint27",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint27->joint26"
+    },
+    {
+      "chain_id": "joint4",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint4->joint0"
+    },
+    {
+      "chain_id": "joint6",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint6->joint5"
+    },
+    {
+      "chain_id": "joint7",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint7->joint4"
+    },
+    {
+      "chain_id": "joint8",
+      "motion_energy": 0.0,
+      "required_area_mm2": 10.0,
+      "torque_proxy_nmm": 0.0,
+      "transition_id": "joint8->joint6"
+    }
+  ],
+  "mode": "global_opt",
+  "objective_priority": "collision_first",
+  "objective_value": 4052.4516392593587,
+  "required_area_mm2": {
+    "joint0->joint2": 10.0,
+    "joint1->joint3": 10.0,
+    "joint10->joint7": 10.0,
+    "joint11->joint12": 10.0,
+    "joint15->joint16": 10.0,
+    "joint16->joint11": 10.0,
+    "joint17->joint20": 10.0,
+    "joint19->joint21": 10.0,
+    "joint2->joint1": 10.0,
+    "joint20->joint23": 10.0,
+    "joint21->joint22": 10.0,
+    "joint23->joint25": 10.0,
+    "joint25->joint27": 10.0,
+    "joint26->joint24": 10.0,
+    "joint27->joint26": 10.0,
+    "joint4->joint0": 10.0,
+    "joint6->joint5": 10.0,
+    "joint7->joint4": 10.0,
+    "joint8->joint6": 10.0
+  },
+  "selected_transition_ids": [
+    "joint0->joint2",
+    "joint1->joint3",
+    "joint10->joint7",
+    "joint11->joint12",
+    "joint15->joint16",
+    "joint17->joint20",
+    "joint19->joint21",
+    "joint2->joint1",
+    "joint20->joint23",
+    "joint23->joint25",
+    "joint25->joint27",
+    "joint26->joint24",
+    "joint27->joint26",
+    "joint4->joint0",
+    "joint6->joint5",
+    "joint7->joint4",
+    "joint8->joint6"
+  ],
+  "solver": "scipy_milp",
+  "status": "status_0"
+}

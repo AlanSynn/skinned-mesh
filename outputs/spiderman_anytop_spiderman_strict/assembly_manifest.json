@@ -1,0 +1,118 @@
+{
+  "format": "obj",
+  "part_count": 28,
+  "parts": [
+    {
+      "link": "joint0",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint0.obj"
+    },
+    {
+      "link": "joint1",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint1.obj"
+    },
+    {
+      "link": "joint10",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint10.obj"
+    },
+    {
+      "link": "joint11",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint11.obj"
+    },
+    {
+      "link": "joint12",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint12.obj"
+    },
+    {
+      "link": "joint13",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint13.obj"
+    },
+    {
+      "link": "joint14",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint14.obj"
+    },
+    {
+      "link": "joint15",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint15.obj"
+    },
+    {
+      "link": "joint16",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint16.obj"
+    },
+    {
+      "link": "joint17",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint17.obj"
+    },
+    {
+      "link": "joint18",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint18.obj"
+    },
+    {
+      "link": "joint19",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint19.obj"
+    },
+    {
+      "link": "joint2",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint2.obj"
+    },
+    {
+      "link": "joint20",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint20.obj"
+    },
+    {
+      "link": "joint21",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint21.obj"
+    },
+    {
+      "link": "joint22",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint22.obj"
+    },
+    {
+      "link": "joint23",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint23.obj"
+    },
+    {
+      "link": "joint24",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint24.obj"
+    },
+    {
+      "link": "joint25",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint25.obj"
+    },
+    {
+      "link": "joint26",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint26.obj"
+    },
+    {
+      "link": "joint27",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint27.obj"
+    },
+    {
+      "link": "joint3",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint3.obj"
+    },
+    {
+      "link": "joint4",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint4.obj"
+    },
+    {
+      "link": "joint5",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint5.obj"
+    },
+    {
+      "link": "joint6",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint6.obj"
+    },
+    {
+      "link": "joint7",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint7.obj"
+    },
+    {
+      "link": "joint8",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint8.obj"
+    },
+    {
+      "link": "joint9",
+      "path": "outputs/spiderman_anytop_spiderman_strict/parts/joint9.obj"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+input_mesh_path: examples/cube_mesh.json
+input_skin_path: examples/cube_skin.json
+output_dir: outputs/cube
+output_format: obj
+csg_backend: manifold
+enable_friction_bumps: true
+enable_range_geometry: true
+close_boundaries: true
+seed: 1234
+degeneracy_factor: 3.8
+normal_map_path: null
+
+sat:
+  grid_steps: 10
+
+am_profile:
+  min_clearance_mm: 0.3
+  amin_mm2: 0.5
+  friction_bump_radius_mm: 0.7
+  resolution_hint_mm: 0.1
+
+defaults:
+  default_model: ball_socket
+  default_beta_deg: 10.0
+
+overrides:
+  - transition_id: root->limb
+    model: hinge
+    hinge_range:
+      forward_deg: 40.0
+      backward_deg: 15.0
+      frame_angle_deg: 0.0

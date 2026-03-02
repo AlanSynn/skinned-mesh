@@ -1,0 +1,52 @@
+input_mesh_path: examples/spiderman_mesh.obj
+input_skin_path: examples/spiderman_skin_autogen.json
+output_dir: outputs/spiderman_anytop_spiderman_strict
+target_height_mm: 100.0
+height_axis: y
+output_format: obj
+csg_backend: manifold
+enable_friction_bumps: true
+enable_range_geometry: true
+close_boundaries: true
+seed: 1234
+degeneracy_factor: 4.0
+normal_map_path: null
+
+sat:
+  grid_steps: 5
+  boundary_samples: 256
+  scale_factor: 1.25
+  rmax_rays: 96
+
+am_profile:
+  min_clearance_mm: 0.3
+  amin_mm2: 10.0
+  friction_bump_radius_mm: 0.7
+  resolution_hint_mm: 0.1
+
+defaults:
+  default_model: ball_socket
+  default_beta_deg: 10.0
+
+overrides: []
+
+motion:
+  source: anytop
+  anytop_cond_path: outputs/anytop_spiderman_processed4/cond.npy
+  anytop_motion_glob: outputs/anytop_spiderman_processed4/motions/*.npy
+  anytop_object_type: SpidermanRig
+  anytop_fps: 20.0
+
+material:
+  density_kg_m3: 1240.0
+  allowable_shear_mpa: 18.0
+  safety_factor: 1.8
+
+optimizer:
+  mode: global_opt
+  objective_priority: collision_first
+  solver: scipy_milp
+  milp_time_limit_sec: 120.0
+  refine_max_iter: 80
+  runtime_budget_min: 10.0
+  collision_margin_mm: 0.15

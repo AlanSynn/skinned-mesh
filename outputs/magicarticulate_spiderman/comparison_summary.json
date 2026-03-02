@@ -1,0 +1,26 @@
+{
+  "mesh_path": "examples/spiderman_mesh.obj",
+  "backend_runs": [
+    {
+      "backend": "magicarticulate",
+      "status": "ok",
+      "message": "skinning synthesized from predicted skeleton; elapsed_sec=33.819",
+      "skin_json_path": "/Users/alansynn/Workspace/src/Research/skinned-mesh/outputs/magicarticulate_spiderman/backends/magicarticulate/skin_from_magicarticulate.json",
+      "raw_prediction_path": "/Users/alansynn/Workspace/src/Research/skinned-mesh/outputs/magicarticulate_spiderman/backends/magicarticulate/magic_pred/spiderman_mesh_pred.txt",
+      "elapsed_sec": 33.915305286005605
+    }
+  ],
+  "metrics": [
+    {
+      "backend": "magicarticulate",
+      "status": "ok",
+      "transition_count": 19,
+      "optimized_joint_count": 18,
+      "excluded_joint_count": 0,
+      "rejected_transition_count": 8,
+      "report_path": "outputs/magicarticulate_spiderman/pipeline/magicarticulate/report.json",
+      "message": "ok"
+    }
+  ],
+  "markdown": "| backend | status | transitions | optimized_joints | excluded_joints | rejected_transitions | message |\n|---|---:|---:|---:|---:|---:|---|\n| magicarticulate | ok | 19 | 18 | 0 | 8 | ok |"
+}

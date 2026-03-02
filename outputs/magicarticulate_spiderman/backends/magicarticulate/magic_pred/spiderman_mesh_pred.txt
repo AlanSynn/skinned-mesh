@@ -1,0 +1,56 @@
+joints joint0 -0.17167103 0.05435628 0.04654750
+joints joint1 -0.16386226 0.05435628 -0.03925751
+joints joint2 -0.16386226 0.05435628 -0.00804529
+joints joint3 -0.14824471 0.05435628 -0.07046211
+joints joint4 -0.14043593 0.05435628 0.17142689
+joints joint5 -0.12481838 -0.06265333 -0.49951768
+joints joint6 -0.11700961 0.01535816 -0.43704748
+joints joint7 -0.08583552 0.02315168 0.28843650
+joints joint8 -0.07802674 -0.04703578 -0.20302826
+joints joint9 -0.04679164 -0.01584644 0.05435628
+joints joint10 -0.03120460 0.02315168 0.31967160
+joints joint11 -0.00780115 -0.00024414 0.19473121
+joints joint12 -0.00780115 0.00755701 0.25720140
+joints joint13 -0.00780115 0.01535816 0.35090670
+joints joint14 -0.00780115 0.02315168 0.33528915
+joints joint15 0.00000000 -0.01584644 0.08559138
+joints joint16 0.00000000 -0.00804529 0.13238302
+joints joint17 0.02339582 0.02315168 0.31967160
+joints joint18 0.03901337 -0.01584644 0.05435628
+joints joint19 0.07802674 -0.03144874 -0.19521949
+joints joint20 0.07802674 0.01535816 0.28843650
+joints joint21 0.10920084 0.02315168 -0.43704748
+joints joint22 0.12481838 -0.02363996 -0.49951768
+joints joint23 0.12481838 0.04654750 0.17142689
+joints joint24 0.14824471 0.06216505 -0.07827088
+joints joint25 0.15605348 0.05435628 0.04654750
+joints joint26 0.15605348 0.06216505 -0.04703578
+joints joint27 0.15605348 0.06216505 -0.01584644
+root joint15
+hier joint15 joint9
+hier joint15 joint18
+hier joint15 joint16
+hier joint9 joint8
+hier joint18 joint19
+hier joint16 joint11
+hier joint8 joint6
+hier joint19 joint21
+hier joint11 joint12
+hier joint6 joint5
+hier joint21 joint22
+hier joint12 joint10
+hier joint12 joint17
+hier joint12 joint14
+hier joint10 joint7
+hier joint17 joint20
+hier joint14 joint13
+hier joint7 joint4
+hier joint20 joint23
+hier joint4 joint0
+hier joint23 joint25
+hier joint0 joint2
+hier joint25 joint27
+hier joint2 joint1
+hier joint27 joint26
+hier joint1 joint3
+hier joint26 joint24

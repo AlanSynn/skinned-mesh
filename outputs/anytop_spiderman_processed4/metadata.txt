@@ -1,0 +1,5 @@
+max joints: 28
+total frames: 637
+duration: 0
+~~~~ objects_counts - Total: 3 ~~~~
+SpidermanRig: 3

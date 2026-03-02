@@ -1,0 +1,9 @@
+[submodule "external/MagicArticulate"]
+	path = external/MagicArticulate
+	url = https://github.com/Seed3D/MagicArticulate.git
+[submodule "external/RigAnything"]
+	path = external/RigAnything
+	url = https://github.com/Isabella98Liu/RigAnything.git
+[submodule "external/UniRig"]
+	path = external/UniRig
+	url = https://github.com/VAST-AI-Research/UniRig.git

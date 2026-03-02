@@ -1,0 +1,62 @@
+{
+  "counts": {
+    "has_stage_diagnostics": true,
+    "optimized_pre_collision": 18,
+    "pre_csg_parts": 28,
+    "sat_locations": 19,
+    "skin_links": 28,
+    "skin_vertices": 10007
+  },
+  "stages": [
+    {
+      "id": "stage_00_scaled_mesh",
+      "label": "Scaled Input Mesh",
+      "path": "outputs/magicarticulate_spiderman/pipeline/magicarticulate/stage_00_scaled_mesh.obj"
+    },
+    {
+      "id": "stage_01_fabrication_mesh",
+      "label": "Fabrication Mesh",
+      "path": "outputs/magicarticulate_spiderman/pipeline/magicarticulate/stage_01_fabrication_mesh.obj"
+    },
+    {
+      "id": "stage_02_parts_pre_csg",
+      "label": "Pre-CSG Segmented Parts",
+      "path": "outputs/magicarticulate_spiderman/pipeline/magicarticulate/stage_02_parts_pre_csg"
+    },
+    {
+      "id": "stage_03_transitions",
+      "label": "Oriented Transitions",
+      "path": "outputs/magicarticulate_spiderman/pipeline/magicarticulate/transitions.json"
+    },
+    {
+      "id": "stage_04_sat_locations",
+      "label": "SAT Joint Centers",
+      "path": "outputs/magicarticulate_spiderman/pipeline/magicarticulate/stage_04_sat_locations.json"
+    },
+    {
+      "id": "stage_05_joints_pre_collision",
+      "label": "Optimized Joints (Pre-Collision)",
+      "path": "outputs/magicarticulate_spiderman/pipeline/magicarticulate/stage_05_joints_pre_collision.json"
+    },
+    {
+      "id": "stage_06_final_joints",
+      "label": "Final Joints (Post-Collision)",
+      "path": "outputs/magicarticulate_spiderman/pipeline/magicarticulate/joints.json"
+    },
+    {
+      "id": "skin_used",
+      "label": "Skin Used By Pipeline",
+      "path": "outputs/magicarticulate_spiderman/pipeline/magicarticulate/skin_used.json"
+    },
+    {
+      "id": "stage_07_core_diagnostics",
+      "label": "Core Transition Diagnostics",
+      "path": "outputs/magicarticulate_spiderman/pipeline/magicarticulate/core_transition_diagnostics.json"
+    },
+    {
+      "id": "stage_08_stage_diagnostics",
+      "label": "Stage Diagnostics",
+      "path": "outputs/magicarticulate_spiderman/pipeline/magicarticulate/stage_diagnostics.json"
+    }
+  ]
+}

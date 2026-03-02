@@ -1,0 +1,56 @@
+mesh_path: examples/spiderman_mesh.obj
+output_dir: outputs/magicarticulate_spiderman
+seed: 1234
+backends:
+  - magicarticulate
+
+riganything:
+  enabled: false
+  fallback_if_unavailable: true
+  fallback_joint_count: 24
+  repo_dir: external/RigAnything
+  python_bin: .venv/bin/python
+  checkpoint_path: null
+  simplify: true
+  target_face_count: 8192
+  timeout_sec: 3600
+
+unirig:
+  enabled: false
+  fallback_if_unavailable: true
+  fallback_joint_count: 24
+  repo_dir: external/UniRig
+  python_bin: .venv/bin/python
+  seed: 1234
+  timeout_sec: 7200
+
+magicarticulate:
+  enabled: true
+  fallback_if_unavailable: true
+  fallback_joint_count: 24
+  repo_dir: external/MagicArticulate
+  python_bin: external/MagicArticulate/.venv310/bin/python
+  pretrained_weights: external/MagicArticulate/skeleton_ckpt/checkpoint_trainonv2_hier.pth
+  hier_order: true
+  input_pc_num: 8192
+  timeout_sec: 3600
+
+pipeline:
+  degeneracy_factor: 4.0
+  sat_grid_steps: 5
+  sat_boundary_samples: 256
+  sat_scale_factor: 1.25
+  sat_rmax_rays: 96
+  target_height_mm: 100.0
+  height_axis: y
+  min_clearance_mm: 0.3
+  amin_mm2: 10.0
+  friction_bump_radius_mm: 0.7
+  resolution_hint_mm: 0.1
+  default_model: ball_socket
+  default_beta_deg: 10.0
+  output_format: obj
+  csg_backend: manifold
+  enable_friction_bumps: true
+  enable_range_geometry: true
+  close_boundaries: true

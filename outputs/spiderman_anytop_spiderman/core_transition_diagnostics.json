@@ -1,0 +1,48 @@
+{
+  "arm_left_ids": [
+    "joint19->joint21",
+    "joint8->joint6"
+  ],
+  "arm_right_ids": [
+    "joint11->joint12",
+    "joint17->joint20"
+  ],
+  "base_counts": {
+    "left": 2,
+    "neck": 1,
+    "right": 2
+  },
+  "final_counts": {
+    "left": 2,
+    "neck": 1,
+    "right": 2
+  },
+  "model_kinds": {
+    "joint0->joint2": "ball_socket",
+    "joint1->joint3": "ball_socket",
+    "joint10->joint7": "ball_socket",
+    "joint11->joint12": "hinge",
+    "joint15->joint16": "ball_socket",
+    "joint16->joint11": "ball_socket",
+    "joint17->joint20": "hinge",
+    "joint19->joint21": "hinge",
+    "joint2->joint1": "ball_socket",
+    "joint20->joint23": "ball_socket",
+    "joint21->joint22": "ball_socket",
+    "joint23->joint25": "ball_socket",
+    "joint25->joint27": "ball_socket",
+    "joint26->joint24": "ball_socket",
+    "joint27->joint26": "ball_socket",
+    "joint4->joint0": "ball_socket",
+    "joint6->joint5": "ball_socket",
+    "joint7->joint4": "ball_socket",
+    "joint8->joint6": "hinge"
+  },
+  "neck_id": "joint0->joint2",
+  "scale_factor": 1.0,
+  "scaled_counts": {
+    "left": 2,
+    "neck": 1,
+    "right": 2
+  }
+}

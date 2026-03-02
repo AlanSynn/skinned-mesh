@@ -1,0 +1,94 @@
+{
+  "collision_report": {
+    "events": [
+      {
+        "action": "reduce",
+        "group_members": [
+          "joint11->joint12",
+          "joint15->joint16",
+          "joint16->joint11"
+        ],
+        "step": 1,
+        "target_transition_id": "joint11->joint12"
+      },
+      {
+        "action": "reduce",
+        "group_members": [
+          "joint11->joint12",
+          "joint15->joint16",
+          "joint16->joint11"
+        ],
+        "step": 2,
+        "target_transition_id": "joint16->joint11"
+      },
+      {
+        "action": "reduce",
+        "group_members": [
+          "joint11->joint12",
+          "joint15->joint16",
+          "joint16->joint11"
+        ],
+        "step": 3,
+        "target_transition_id": "joint11->joint12"
+      },
+      {
+        "action": "reduce",
+        "group_members": [
+          "joint11->joint12",
+          "joint15->joint16",
+          "joint16->joint11"
+        ],
+        "step": 4,
+        "target_transition_id": "joint16->joint11"
+      },
+      {
+        "action": "reduce",
+        "group_members": [
+          "joint11->joint12",
+          "joint15->joint16",
+          "joint16->joint11"
+        ],
+        "step": 5,
+        "target_transition_id": "joint15->joint16"
+      },
+      {
+        "action": "reduce",
+        "group_members": [
+          "joint11->joint12",
+          "joint15->joint16",
+          "joint16->joint11"
+        ],
+        "step": 6,
+        "target_transition_id": "joint11->joint12"
+      },
+      {
+        "action": "reduce",
+        "group_members": [
+          "joint15->joint16",
+          "joint16->joint11"
+        ],
+        "step": 7,
+        "target_transition_id": "joint16->joint11"
+      },
+      {
+        "action": "done",
+        "group_members": [
+          "joint15->joint16",
+          "joint16->joint11"
+        ],
+        "step": 7,
+        "target_transition_id": null
+      }
+    ],
+    "excluded_transition_ids": []
+  },
+  "excluded_joint_count": 0,
+  "notes": [
+    "Input mesh scaled by factor 486.978203 to target 100.000 mm along y-axis.",
+    "Normal-map inversion not applied (optional stage).",
+    "Joint joint21->joint22 below Amin (8.5529)."
+  ],
+  "optimized_joint_count": 18,
+  "rejected_transition_count": 8,
+  "transition_count": 19
+}

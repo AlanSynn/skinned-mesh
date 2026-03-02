@@ -1,0 +1,16 @@
+{
+  "collision_report": {
+    "events": [],
+    "excluded_transition_ids": []
+  },
+  "excluded_joint_count": 0,
+  "notes": [
+    "Input mesh scaled by factor 486.978203 to target 100.000 mm along y-axis.",
+    "Normal-map inversion not applied (optional stage).",
+    "AnyTop motion loaded: 3 files, 489 frames.",
+    "Global optimization selected 17 / 18 candidates."
+  ],
+  "optimized_joint_count": 17,
+  "rejected_transition_count": 8,
+  "transition_count": 19
+}

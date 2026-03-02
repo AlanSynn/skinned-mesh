@@ -1,0 +1,188 @@
+{
+  "dropped_transition_ids": [
+    "joint16->joint11"
+  ],
+  "evidence": [
+    {
+      "chain_id": "joint0",
+      "motion_energy": 0.4625174781473322,
+      "required_area_mm2": 10.024362927707887,
+      "torque_proxy_nmm": 3.929504469014002,
+      "transition_id": "joint0->joint2"
+    },
+    {
+      "chain_id": "joint1",
+      "motion_energy": 0.24455464203315602,
+      "required_area_mm2": 10.024376992428056,
+      "torque_proxy_nmm": 3.9317729722671184,
+      "transition_id": "joint1->joint3"
+    },
+    {
+      "chain_id": "joint10",
+      "motion_energy": 0.4399179200960582,
+      "required_area_mm2": 10.073618049275533,
+      "torque_proxy_nmm": 11.873878915408485,
+      "transition_id": "joint10->joint7"
+    },
+    {
+      "chain_id": "joint11",
+      "motion_energy": 0.08100518492765055,
+      "required_area_mm2": 10.027335159367995,
+      "torque_proxy_nmm": 4.408896672257146,
+      "transition_id": "joint11->joint12"
+    },
+    {
+      "chain_id": "joint15",
+      "motion_energy": 0.07604413698147322,
+      "required_area_mm2": 10.01873630876932,
+      "torque_proxy_nmm": 3.021985285374126,
+      "transition_id": "joint15->joint16"
+    },
+    {
+      "chain_id": "joint16",
+      "motion_energy": 0.1094001144495376,
+      "required_area_mm2": 10.03183877827537,
+      "torque_proxy_nmm": 5.135286818608133,
+      "transition_id": "joint16->joint11"
+    },
+    {
+      "chain_id": "joint17",
+      "motion_energy": 0.2698421969829321,
+      "required_area_mm2": 10.049429741744666,
+      "torque_proxy_nmm": 7.972538991075203,
+      "transition_id": "joint17->joint20"
+    },
+    {
+      "chain_id": "joint19",
+      "motion_energy": 0.6675493195663961,
+      "required_area_mm2": 10.06889128120354,
+      "torque_proxy_nmm": 11.111496968312833,
+      "transition_id": "joint19->joint21"
+    },
+    {
+      "chain_id": "joint2",
+      "motion_energy": 0.31121026838310606,
+      "required_area_mm2": 10.017322334600978,
+      "torque_proxy_nmm": 2.7939249356416145,
+      "transition_id": "joint2->joint1"
+    },
+    {
+      "chain_id": "joint20",
+      "motion_energy": 0.14762181456107978,
+      "required_area_mm2": 10.014739927474547,
+      "torque_proxy_nmm": 2.3774076571850595,
+      "transition_id": "joint20->joint23"
+    },
+    {
+      "chain_id": "joint21",
+      "motion_energy": 0.22894685640852713,
+      "required_area_mm2": 10.009220717024435,
+      "torque_proxy_nmm": 1.4872124232961363,
+      "transition_id": "joint21->joint22"
+    },
+    {
+      "chain_id": "joint23",
+      "motion_energy": 0.14065782010251326,
+      "required_area_mm2": 10.011786226003078,
+      "torque_proxy_nmm": 1.9010041940448688,
+      "transition_id": "joint23->joint25"
+    },
+    {
+      "chain_id": "joint25",
+      "motion_energy": 0.14906901116755195,
+      "required_area_mm2": 10.008450826154077,
+      "torque_proxy_nmm": 1.363036476463866,
+      "transition_id": "joint25->joint27"
+    },
+    {
+      "chain_id": "joint26",
+      "motion_energy": 0.164116230696603,
+      "required_area_mm2": 10.013185580594806,
+      "torque_proxy_nmm": 2.126706547549405,
+      "transition_id": "joint26->joint24"
+    },
+    {
+      "chain_id": "joint27",
+      "motion_energy": 0.14413801507316337,
+      "required_area_mm2": 10.0074064326853,
+      "torque_proxy_nmm": 1.1945859169840558,
+      "transition_id": "joint27->joint26"
+    },
+    {
+      "chain_id": "joint4",
+      "motion_energy": 0.693857170969177,
+      "required_area_mm2": 10.045617254707798,
+      "torque_proxy_nmm": 7.3576217270643225,
+      "transition_id": "joint4->joint0"
+    },
+    {
+      "chain_id": "joint6",
+      "motion_energy": 0.10040139056853938,
+      "required_area_mm2": 10.005276982531646,
+      "torque_proxy_nmm": 0.8511262147815883,
+      "transition_id": "joint6->joint5"
+    },
+    {
+      "chain_id": "joint7",
+      "motion_energy": 0.4980310376593501,
+      "required_area_mm2": 10.053011643958055,
+      "torque_proxy_nmm": 8.550265154524947,
+      "transition_id": "joint7->joint4"
+    },
+    {
+      "chain_id": "joint8",
+      "motion_energy": 0.2500250014815323,
+      "required_area_mm2": 10.025319241623725,
+      "torque_proxy_nmm": 4.083748648987944,
+      "transition_id": "joint8->joint6"
+    }
+  ],
+  "mode": "global_opt",
+  "objective_priority": "collision_first",
+  "objective_value": 17180.394533759623,
+  "refine_applied": false,
+  "refine_max_iter": 80,
+  "required_area_mm2": {
+    "joint0->joint2": 10.024362927707887,
+    "joint1->joint3": 10.024376992428056,
+    "joint10->joint7": 10.073618049275533,
+    "joint11->joint12": 10.027335159367995,
+    "joint15->joint16": 10.01873630876932,
+    "joint16->joint11": 10.03183877827537,
+    "joint17->joint20": 10.049429741744666,
+    "joint19->joint21": 10.06889128120354,
+    "joint2->joint1": 10.017322334600978,
+    "joint20->joint23": 10.014739927474547,
+    "joint21->joint22": 10.009220717024435,
+    "joint23->joint25": 10.011786226003078,
+    "joint25->joint27": 10.008450826154077,
+    "joint26->joint24": 10.013185580594806,
+    "joint27->joint26": 10.0074064326853,
+    "joint4->joint0": 10.045617254707798,
+    "joint6->joint5": 10.005276982531646,
+    "joint7->joint4": 10.053011643958055,
+    "joint8->joint6": 10.025319241623725
+  },
+  "selected_transition_ids": [
+    "joint0->joint2",
+    "joint1->joint3",
+    "joint10->joint7",
+    "joint11->joint12",
+    "joint15->joint16",
+    "joint17->joint20",
+    "joint19->joint21",
+    "joint2->joint1",
+    "joint20->joint23",
+    "joint21->joint22",
+    "joint23->joint25",
+    "joint25->joint27",
+    "joint26->joint24",
+    "joint27->joint26",
+    "joint4->joint0",
+    "joint6->joint5",
+    "joint7->joint4",
+    "joint8->joint6"
+  ],
+  "solver": "scipy_milp",
+  "status": "status_0"
+}

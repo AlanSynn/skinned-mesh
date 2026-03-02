@@ -1,0 +1,73 @@
+{
+  "bridge_report": {
+    "collision_report": {
+      "events": [],
+      "excluded_transition_ids": []
+    },
+    "excluded_joint_count": 0,
+    "notes": [
+      "Input mesh scaled by factor 486.978203 to target 100.000 mm along y-axis.",
+      "Normal-map inversion not applied (optional stage).",
+      "AnyTop motion loaded: 1 files, 180 frames.",
+      "Global optimization selected 17 / 18 candidates."
+    ],
+    "optimized_joint_count": 17,
+    "rejected_transition_count": 8,
+    "transition_count": 19
+  },
+  "motion_evidence_nonzero": {
+    "bridge": 19,
+    "real": 0
+  },
+  "real_report": {
+    "collision_report": {
+      "events": [],
+      "excluded_transition_ids": []
+    },
+    "excluded_joint_count": 0,
+    "notes": [
+      "Input mesh scaled by factor 486.978203 to target 100.000 mm along y-axis.",
+      "Normal-map inversion not applied (optional stage).",
+      "AnyTop motion loaded: 3 files, 489 frames.",
+      "Global optimization selected 17 / 18 candidates."
+    ],
+    "optimized_joint_count": 17,
+    "rejected_transition_count": 8,
+    "transition_count": 19
+  },
+  "required_area": {
+    "bridge_max": 10.051254091349987,
+    "bridge_min": 10.002769391843845,
+    "delta_by_transition": {
+      "joint0->joint2": -0.007147956079821327,
+      "joint1->joint3": -0.01698966325083795,
+      "joint10->joint7": -0.034069924071005175,
+      "joint11->joint12": -0.0353934868176502,
+      "joint15->joint16": -0.016011626495359366,
+      "joint16->joint11": -0.05077039450235432,
+      "joint17->joint20": -0.05125409134998726,
+      "joint19->joint21": -0.019442436212584013,
+      "joint2->joint1": -0.00445546861249646,
+      "joint20->joint23": -0.022962855958526873,
+      "joint21->joint22": -0.0027693918438451703,
+      "joint23->joint25": -0.006928285952144009,
+      "joint25->joint27": -0.012208922443720738,
+      "joint26->joint24": -0.00835256838182552,
+      "joint27->joint26": -0.015206066516297412,
+      "joint4->joint0": -0.019009294784995134,
+      "joint6->joint5": -0.004996078394317038,
+      "joint7->joint4": -0.015821505396559132,
+      "joint8->joint6": -0.017941150583480336
+    },
+    "real_max": 10.0,
+    "real_min": 10.0
+  },
+  "selected": {
+    "bridge_count": 17,
+    "intersection_count": 17,
+    "only_bridge": [],
+    "only_real": [],
+    "real_count": 17
+  },
+  "stage_diagnostics_equal": false
+}

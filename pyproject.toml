@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skinned-mesh"
+version = "0.1.0"
+description = "Research-faithful articulated character fabrication from skinned meshes"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "skinned-mesh" }]
+dependencies = [
+  "numpy>=2.0",
+  "scipy>=1.12",
+  "trimesh>=4.0",
+  "pygltflib>=1.16",
+  "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.6",
+  "mypy>=1.11",
+]
+csg = [
+  "manifold3d>=2.5",
+]
+
+[project.scripts]
+skinned-mesh = "skinned_mesh.app.cli:main"
+skinned-mesh-compare-dl = "skinned_mesh.app.compare_dl_cli:main"
+skinned-mesh-visualize-compare = "skinned_mesh.app.visualize_compare_cli:main"
+skinned-mesh-view-parts = "skinned_mesh.app.parts_viewer_cli:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["skinned_mesh*"]
+
+[tool.setuptools.package-data]
+skinned_mesh = ["py.typed"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["external"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "PIE", "RUF"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unreachable = true
+warn_return_any = true
+warn_unused_ignores = true
+exclude = ["tests"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]

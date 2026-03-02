@@ -1,0 +1,14 @@
+{
+  "format": "obj",
+  "part_count": 2,
+  "parts": [
+    {
+      "link": "limb",
+      "path": "outputs/spiderman_analysis/parts/limb.obj"
+    },
+    {
+      "link": "root",
+      "path": "outputs/spiderman_analysis/parts/root.obj"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "mesh_path": "examples/spiderman_mesh.obj",
+  "backend_runs": [
+    {
+      "backend": "riganything",
+      "status": "ok",
+      "message": "fallback_reason=preflight:checkpoint_missing:Missing RigAnything checkpoint: external/RigAnything/ckpt/riganything_ckpt.pt",
+      "skin_json_path": "outputs/dl_compare_spiderman/backends/skin_fallback_riganything.json",
+      "raw_prediction_path": null,
+      "elapsed_sec": 0.18383364700093807
+    },
+    {
+      "backend": "unirig",
+      "status": "ok",
+      "message": "fallback_reason=preflight:checkpoint_missing:UniRig checkpoints missing. expected: external/UniRig/experiments/skeleton/articulation-xl_quantization_256/model.ckpt and external/UniRig/experiments/skin/articulation-xl/model.ckpt",
+      "skin_json_path": "outputs/dl_compare_spiderman/backends/skin_fallback_unirig.json",
+      "raw_prediction_path": null,
+      "elapsed_sec": 0.16751125900009356
+    },
+    {
+      "backend": "magicarticulate",
+      "status": "ok",
+      "message": "fallback_reason=preflight:deps_missing:missing modules: torch,trimesh,accelerate,mesh2sdf",
+      "skin_json_path": "outputs/dl_compare_spiderman/backends/skin_fallback_magicarticulate.json",
+      "raw_prediction_path": null,
+      "elapsed_sec": 0.15967134199854627
+    }
+  ],
+  "metrics": [
+    {
+      "backend": "riganything",
+      "status": "ok",
+      "transition_count": 1,
+      "optimized_joint_count": 1,
+      "excluded_joint_count": 0,
+      "rejected_transition_count": 0,
+      "report_path": "outputs/dl_compare_spiderman/pipeline/riganything/report.json",
+      "message": "ok"
+    },
+    {
+      "backend": "unirig",
+      "status": "ok",
+      "transition_count": 1,
+      "optimized_joint_count": 1,
+      "excluded_joint_count": 0,
+      "rejected_transition_count": 0,
+      "report_path": "outputs/dl_compare_spiderman/pipeline/unirig/report.json",
+      "message": "ok"
+    },
+    {
+      "backend": "magicarticulate",
+      "status": "ok",
+      "transition_count": 1,
+      "optimized_joint_count": 1,
+      "excluded_joint_count": 0,
+      "rejected_transition_count": 0,
+      "report_path": "outputs/dl_compare_spiderman/pipeline/magicarticulate/report.json",
+      "message": "ok"
+    }
+  ],
+  "markdown": "| backend | status | transitions | optimized_joints | excluded_joints | rejected_transitions | message |\n|---|---:|---:|---:|---:|---:|---|\n| riganything | ok | 1 | 1 | 0 | 0 | ok |\n| unirig | ok | 1 | 1 | 0 | 0 | ok |\n| magicarticulate | ok | 1 | 1 | 0 | 0 | ok |"
+}

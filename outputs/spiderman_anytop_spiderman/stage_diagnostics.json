@@ -1,0 +1,136 @@
+{
+  "dropped_after_collision_ids": [],
+  "dropped_after_sat_details": [
+    {
+      "message": "Dropped after SAT but no optimize detail was recorded",
+      "min_critical_area": null,
+      "reason_code": "joint.unknown",
+      "transition_id": "joint16->joint11"
+    },
+    {
+      "message": "Joint joint21->joint22 below required area (8.5529 < 10.0046).",
+      "min_critical_area": 8.552893729731249,
+      "reason_code": "joint.below_required_area",
+      "transition_id": "joint21->joint22"
+    }
+  ],
+  "dropped_after_sat_ids": [
+    "joint16->joint11",
+    "joint21->joint22"
+  ],
+  "final_total": 17,
+  "optimized_pre_collision_total": 17,
+  "sat_offset_over_rmax_stats": {
+    "max": 0.5127621163451612,
+    "min": 0.027406932310083697,
+    "p50": 0.2038066582626041,
+    "p90": 0.4663767237362522
+  },
+  "sat_offset_stats_mm": {
+    "max": 8.53860593821204,
+    "min": 0.2280970381874238,
+    "p50": 1.6594877874260698,
+    "p90": 3.557812106331431
+  },
+  "sat_quality_top_offset": [
+    {
+      "center_offset_mm": 8.53860593821204,
+      "offset_along_normal_mm": 2.886579864025407e-15,
+      "offset_in_plane_mm": 8.53860593821204,
+      "offset_over_rmax": 0.42972473938822076,
+      "rmax_mm": 19.86994267625378,
+      "transition_id": "joint15->joint16"
+    },
+    {
+      "center_offset_mm": 3.850770587232759,
+      "offset_along_normal_mm": 6.8833827526759706e-15,
+      "offset_in_plane_mm": 3.850770587232759,
+      "offset_over_rmax": 0.16407057983038198,
+      "rmax_mm": 23.470207707035165,
+      "transition_id": "joint16->joint11"
+    },
+    {
+      "center_offset_mm": 3.557812106331431,
+      "offset_along_normal_mm": 9.43689570931383e-15,
+      "offset_in_plane_mm": 3.5578121063314305,
+      "offset_over_rmax": 0.1307362131776457,
+      "rmax_mm": 27.213669570626465,
+      "transition_id": "joint11->joint12"
+    },
+    {
+      "center_offset_mm": 3.3223238967220445,
+      "offset_along_normal_mm": 4.3021142204224816e-16,
+      "offset_in_plane_mm": 3.3223238967220445,
+      "offset_over_rmax": 0.5127621163451612,
+      "rmax_mm": 6.479269413276334,
+      "transition_id": "joint26->joint24"
+    },
+    {
+      "center_offset_mm": 2.132195287428707,
+      "offset_along_normal_mm": 1.6653345369377348e-16,
+      "offset_in_plane_mm": 2.132195287428707,
+      "offset_over_rmax": 0.4663767237362522,
+      "rmax_mm": 4.571830408574415,
+      "transition_id": "joint25->joint27"
+    },
+    {
+      "center_offset_mm": 2.060139633767094,
+      "offset_along_normal_mm": 4.440892098500626e-16,
+      "offset_in_plane_mm": 2.060139633767094,
+      "offset_over_rmax": 0.4589504894368942,
+      "rmax_mm": 4.488805832399844,
+      "transition_id": "joint2->joint1"
+    },
+    {
+      "center_offset_mm": 1.9933032408986584,
+      "offset_along_normal_mm": 6.418476861114186e-16,
+      "offset_in_plane_mm": 1.9933032408986584,
+      "offset_over_rmax": 0.48102152971533985,
+      "rmax_mm": 4.143896099782188,
+      "transition_id": "joint27->joint26"
+    },
+    {
+      "center_offset_mm": 1.9519268073615132,
+      "offset_along_normal_mm": 7.327471962526033e-15,
+      "offset_in_plane_mm": 1.9519268073615132,
+      "offset_over_rmax": 0.22738947055715442,
+      "rmax_mm": 8.58406857001277,
+      "transition_id": "joint7->joint4"
+    },
+    {
+      "center_offset_mm": 1.710776900905165,
+      "offset_along_normal_mm": 1.1726730697603216e-15,
+      "offset_in_plane_mm": 1.710776900905165,
+      "offset_over_rmax": 0.4027297712059407,
+      "rmax_mm": 4.2479524068518355,
+      "transition_id": "joint0->joint2"
+    },
+    {
+      "center_offset_mm": 1.6594877874260698,
+      "offset_along_normal_mm": 1.8041124150158794e-15,
+      "offset_in_plane_mm": 1.65948778742607,
+      "offset_over_rmax": 0.3129944822267391,
+      "rmax_mm": 5.3019713817954965,
+      "transition_id": "joint4->joint0"
+    },
+    {
+      "center_offset_mm": 1.6411243534008135,
+      "offset_along_normal_mm": 3.552713678800501e-15,
+      "offset_in_plane_mm": 1.6411243534008138,
+      "offset_over_rmax": 0.2038066582626041,
+      "rmax_mm": 8.05235887478333,
+      "transition_id": "joint20->joint23"
+    },
+    {
+      "center_offset_mm": 1.2607836275457742,
+      "offset_along_normal_mm": 3.608224830031759e-15,
+      "offset_in_plane_mm": 1.2607836275457742,
+      "offset_over_rmax": 0.1865741035470245,
+      "rmax_mm": 6.757548896532706,
+      "transition_id": "joint23->joint25"
+    }
+  ],
+  "sat_total": 19,
+  "transitions_rejected_total": 8,
+  "transitions_total": 19
+}

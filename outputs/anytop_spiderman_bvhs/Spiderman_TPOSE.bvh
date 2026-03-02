@@ -1,0 +1,141 @@
+HIERARCHY
+ROOT joint15
+{
+	OFFSET 0.000000 0.000000 0.000000
+	CHANNELS 6 Xposition Yposition Zposition Zrotation Yrotation Xrotation 
+	JOINT joint9
+	{
+		OFFSET -0.040150 0.000904 -0.035647
+		CHANNELS 3 Zrotation Yrotation Xrotation
+		JOINT joint8
+		{
+			OFFSET -0.013711 -0.015659 -0.235220
+			CHANNELS 3 Zrotation Yrotation Xrotation
+			JOINT joint6
+			{
+				OFFSET -0.046444 0.031182 -0.185544
+				CHANNELS 3 Zrotation Yrotation Xrotation
+				End Site #name: joint5
+				{
+					OFFSET -0.015070 -0.026010 -0.047872
+				}
+			}
+		}
+	}
+	JOINT joint16
+	{
+		OFFSET 0.002106 0.007719 0.072238
+		CHANNELS 3 Zrotation Yrotation Xrotation
+		JOINT joint11
+		{
+			OFFSET -0.019351 0.007116 0.076719
+			CHANNELS 3 Zrotation Yrotation Xrotation
+			JOINT joint12
+			{
+				OFFSET 0.007295 0.001876 0.038664
+				CHANNELS 3 Zrotation Yrotation Xrotation
+				JOINT joint10
+				{
+					OFFSET -0.022427 -0.023869 0.125060
+					CHANNELS 3 Zrotation Yrotation Xrotation
+					JOINT joint7
+					{
+						OFFSET -0.058297 0.033234 -0.106202
+						CHANNELS 3 Zrotation Yrotation Xrotation
+						JOINT joint4
+						{
+							OFFSET -0.031333 0.033571 -0.091175
+							CHANNELS 3 Zrotation Yrotation Xrotation
+							JOINT joint0
+							{
+								OFFSET -0.023995 0.003385 -0.113922
+								CHANNELS 3 Zrotation Yrotation Xrotation
+								JOINT joint2
+								{
+									OFFSET 0.012062 -0.013878 -0.062989
+									CHANNELS 3 Zrotation Yrotation Xrotation
+									JOINT joint1
+									{
+										OFFSET 0.009017 -0.008413 -0.038855
+										CHANNELS 3 Zrotation Yrotation Xrotation
+										End Site #name: joint3
+										{
+											OFFSET 0.016034 -0.009740 -0.026864
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+				JOINT joint14
+				{
+					OFFSET 0.005833 -0.027204 0.145715
+					CHANNELS 3 Zrotation Yrotation Xrotation
+					End Site #name: joint13
+					{
+						OFFSET 0.000682 -0.007006 0.018770
+					}
+				}
+				JOINT joint17
+				{
+					OFFSET 0.037847 -0.022693 0.123725
+					CHANNELS 3 Zrotation Yrotation Xrotation
+					JOINT joint20
+					{
+						OFFSET 0.059304 0.028529 -0.100154
+						CHANNELS 3 Zrotation Yrotation Xrotation
+						JOINT joint23
+						{
+							OFFSET 0.030093 0.028254 -0.088070
+							CHANNELS 3 Zrotation Yrotation Xrotation
+							JOINT joint25
+							{
+								OFFSET 0.023243 0.005414 -0.123520
+								CHANNELS 3 Zrotation Yrotation Xrotation
+								JOINT joint27
+								{
+									OFFSET -0.009604 -0.006894 -0.071015
+									CHANNELS 3 Zrotation Yrotation Xrotation
+									JOINT joint26
+									{
+										OFFSET -0.009273 -0.007579 -0.037957
+										CHANNELS 3 Zrotation Yrotation Xrotation
+										End Site #name: joint24
+										{
+											OFFSET -0.012965 -0.007422 -0.028179
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	JOINT joint18
+	{
+		OFFSET 0.031237 0.000904 -0.032095
+		CHANNELS 3 Zrotation Yrotation Xrotation
+		JOINT joint19
+		{
+			OFFSET 0.023411 -0.011642 -0.230611
+			CHANNELS 3 Zrotation Yrotation Xrotation
+			JOINT joint21
+			{
+				OFFSET 0.045163 0.037907 -0.193883
+				CHANNELS 3 Zrotation Yrotation Xrotation
+				End Site #name: joint22
+				{
+					OFFSET 0.015575 -0.011625 -0.045507
+				}
+			}
+		}
+	}
+}
+MOTION
+Frames: 2
+Frame Time: 0.050000
+0.000547 -0.009326 12.051153 0.000000 0.800000 0.000000 0.046645 0.953908 0.382169 0.092607 0.935732 0.749097 0.137251 0.905764 1.086150 0.214085 1.007710 1.610403 0.261743 0.946723 1.888978 0.306101 0.874210 2.092219 0.401586 0.902106 2.528811 0.443998 0.796504 2.564898 0.482618 0.681954 2.498695 0.621639 0.483463 2.333761 0.655143 0.335304 1.949257 0.687141 0.184322 1.486952 0.831705 -0.133139 0.449698 0.897903 -0.458791 -0.824995 1.024141 -0.672570 -1.569827 1.057738 -0.833993 -2.169254 1.087809 -0.986101 -2.682713 1.112805 -1.127574 -3.089769 1.131166 -1.257163 -3.374222 1.141457 -1.373651 -3.524746 1.142498 -1.475830 -3.535353 1.133478 -1.562482 -3.405623 
+0.281345 0.201241 12.049970 0.011344 0.799934 0.028235 0.060284 0.952420 0.415355 0.106068 0.932861 0.780229 0.150433 0.901559 1.113989 0.229074 1.001254 1.637782 0.276182 0.938889 1.910132 0.319920 0.865127 2.106308 0.416565 0.890370 2.536221 0.458154 0.783689 2.563299 0.495947 0.668247 2.488156 0.634702 0.466652 2.303592 0.667333 0.318147 1.911565 0.698476 0.167020 1.443241 0.842380 -0.151987 0.393724 0.906531 -0.476563 -0.879519 1.032453 -0.691155 -1.625420 1.064643 -0.851574 -2.218209 1.093144 -1.002540 -2.723078 1.116405 -1.142741 -3.119934 1.132877 -1.270926 -3.392982 1.141151 -1.385880 -3.531352 1.140083 -1.486386 -3.529536 1.128907 -1.571223 -3.387612 

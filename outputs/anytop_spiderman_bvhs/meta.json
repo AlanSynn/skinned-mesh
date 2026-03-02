@@ -1,0 +1,11 @@
+{
+  "root_original": "joint15",
+  "root_reindexed": "joint15",
+  "face_joints_names": [
+    "joint13",
+    "joint8",
+    "joint25",
+    "joint0"
+  ],
+  "joint_count": 28
+}
